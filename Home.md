@@ -1,1 +1,8 @@
-* [Installation](#)
+The wiki documents the current release version of **NITRO Competitions**, and does not include documentation on previous versions.
+
+If you need assistance with a previous version, please [open an issue][1] with your question and we'll be happy to connect with you about what can be done.
+
+* [Installation][2]
+
+  [1]: https://github.com/NUBIC/nitro-competitions/issues
+  [2]: https://github.com/NUBIC/nitro-competitions/wiki/Installation
