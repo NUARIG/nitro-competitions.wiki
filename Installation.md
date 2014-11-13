@@ -8,7 +8,7 @@ Certain database entries must be present in **NITRO Competitions** before the ap
 * When you're ready to add these database entries, type the following from your application's install directory:
   * `bundle exec rake db:seed`
 
-## Configuring for your institution
+## Customizing for your institution
 
 See the file `config/initializers/nucats_assist.rb` for all the settings/branding options available for your installation.
 
