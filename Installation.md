@@ -22,4 +22,3 @@ See the file `config/initializers/nucats_assist.rb` for all the settings/brandin
 
   [1]: http://rubyonrails.org/
   [2]: https://github.com/NUBIC/nitro-competitions/blob/master/config/database.yml.example
-  [3]: https://github.com/NUBIC/nitro-competitions/blob/master/config/deploy.rb#L46
