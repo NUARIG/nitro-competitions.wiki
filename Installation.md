@@ -13,13 +13,9 @@ Take a look at [`config/database.yml.example`][2] if you want an example of what
 Certain database entries must be present in **NITRO**Competitions before the application can work.
 
 **For development/test work**
-* Add users
+* Add users and at least one sponsor
   * `bundle exec rake setup:create_users`
   * `bundle exec rake setup:create_sponsor`
-
-* To get an idea of what minimal database entries are needed, look inside of `db/seeds.rb`
-* When you're ready to add these database entries, type the following from your application's install directory:
-  * `bundle exec rake db:seed`
 
 ## Customizing for your institution
 
