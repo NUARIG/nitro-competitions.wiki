@@ -1,4 +1,4 @@
-The wiki documents the *current* release version of **NITRO Competitions** only, and does not include documentation on previous versions.
+The wiki documents the *current* release version of **NITRO**Competitions only, and does not include documentation on previous versions.
 
 ## Contents
 1. [Getting help][1]
