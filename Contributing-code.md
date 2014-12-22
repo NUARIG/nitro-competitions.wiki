@@ -17,6 +17,7 @@ This is a list of things that are either pet peeves, or just don't seem to make 
 
 * Put `private` methods all together in their own section at the bottom of the file. I know [this rule is being broken all over the place](https://github.com/NUBIC/nitro-competitions/blob/e8869d3c52d237707f78add6e8f343ef6009b402/app/controllers/applicants_controller.rb#L98), but this style is going away. I will happily accept pull requests that do nothing be cleanup files like this. This...is a mess.
 * Code is code. English is English. Please don't cross the two by going bonkers with so-called "code readability" crusades. If you've done any significant work in a language whose designers think that [code that reads like English is some kind of virtue](http://en.wikipedia.org/wiki/AppleScript), then I hope you've come away from that experience knowing the pain points. Code is (or at least should be) clear and unambiguous. Seeing a word in code that you don't understand (e.g. "idempotent") doesn't make it unclear, it just means you should lookup the definition of that word. What's unclear is when we use English words that have vague meanings in code.
+* Don't add gems to the `Gemfile` without justification. Every time a gem is added you're adding a bunch of other stuff too: future maintenance, an integration point that you need to maintain, complication to your app that isn't within your control, and other things. You're also introducing the priorities of the gem's developer(s) to your application when perhaps that's not necessary.
 
 ## Model style
 
