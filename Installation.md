@@ -4,18 +4,29 @@
 
 Rather than store database credentials in source control, **NITRO**Competitions uses a symbolic link in place of the standard Rails file, `config/database.yml`.
 
-To connect your deployment to your database, create a symbolic link called `config/database.yml` and point it to your config file.
+To connect your deployment to your database, create a symbolic link called `config/database.yml` and point it to your config file. At NUBIC we point the symlink to `/etc/nubic/db/nitro_competitions.yml`, but it really doesn't matter where the file goes.
 
 Take a look at [`config/database.yml.example`][2] if you want an example of what your database config file should contain.
 
 ## Minimal database entries
 
-Certain database entries must be present in **NITRO**Competitions before the application can work.
+Assuming your database is connected and working you can run the following task to fill your database with minimal data for testing and development purposes.
 
-**For development/test work**
-* Add users and at least one sponsor
-  * `bundle exec rake setup:create_users`
-  * `bundle exec rake setup:create_sponsor`
+    bundle exec rake setup:reset_demo
+
+**Assumptions about this task:**
+
+* You're **NOT** running it in production, as it will **wipe your data.**
+* You're not using `OmniAuth`. This task sets up local application user accounts you can use to login.
+
+**After resetting:**
+
+You can login to the application with any of three user accounts, all of which have the password of `demo`
+* `admin`
+* `reviewer`
+* `user`
+
+Checkout our [public demo server](http://grants-demo.nubic.northwestern.edu/) for an idea of how things should work when you're done.
 
 ## Customizing for your institution
 
