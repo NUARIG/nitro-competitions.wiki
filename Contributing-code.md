@@ -1,1 +1,37 @@
-WIP
+*(work in progress)*
+
+If your patch is good, well thought out, and fits in with the direction of the app, then there's a decent chance it'll be accepted. The basic github contribution workflow applies:
+
+**fork -> patch -> submit pull request**
+
+This guide is <u>**not**</u> required reading for contributors. It is intended to help you increase the probability that your pull request is accepted.
+
+Here's some general advice:
+
+* Follow standards and conventions for the language (Ruby) and framework (Rails)
+* Leave the code better than you found it
+
+## General Ruby style
+
+This is a list of things that are either pet peeves, or just don't seem to make much sense, and I'm going to pick on the project itself to point out where I think it can be improved.
+
+1. Put `private` methods all together in their own section at the bottom of the file. I know [this rule is being broken all over the place](https://github.com/NUBIC/nitro-competitions/blob/e8869d3c52d237707f78add6e8f343ef6009b402/app/controllers/applicants_controller.rb#L98), but this style is going away. I will happily accept pull requests that do nothing be cleanup files like this. This...is a mess.
+
+## Model style
+
+### Group associations, accessors, validations, scopes, and callbacks in consistent ways.
+
+
+
+## Controller style
+
+Stick with the default Rails controller actions for the most part (`new, create, edit, update, delete, index`). If you're thinking:
+
+> I think this model needs an "archive" action, so I'll create a new action
+> called "archive" and add it to the associated controller.
+
+Technically archiving is a *type* of updating, so put that code in the `update` action unless you are willing to go through the trouble of arguing to the contrary, knowing full-well that there will be disagreement.
+
+## View style
+
+I know it doesn't look like it in most places, but the project is migrating to [`haml`](http://haml.info/). If you see an ERB view hanging out there and want to convert it to `haml`, then I would be quite appreciative. This kind of cleanup is something that just needs to be done, yet isn't always a priority if the view is working as designed.
