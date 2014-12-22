@@ -24,6 +24,10 @@ This is a list of things that are either pet peeves, or just don't seem to make 
 * Do more of [this](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/app/models/program.rb) (notice how associations, accessors, callbacks, validations, and scopes are all neatly put together - also notice how all validations associated with a given column are put together)
 * ...and less of [this]()
 
+### Don't try to be too clever
+
+You don't need custom validation messages everywhere. This is an attempt to be clever and often adds to the amount of work it takes to maintain the code over the long-term. If you're adding a custom validation message for a field, first ask yourself, "Is this really necessary, or am I just rewording the default Rails validation message?"
+
 ## Controller style
 
 Stick with the default Rails controller actions for the most part (`new, create, edit, update, delete, index`). If you're thinking:
