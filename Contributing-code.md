@@ -23,7 +23,21 @@ This is a list of things that are either pet peeves, or just don't seem to make 
 ### Group and order things consistently
 
 * Do more of [this](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/app/models/program.rb) (notice how associations, accessors, callbacks, validations, and scopes are all neatly put together - also notice how all validations associated with a given column are put together)
-* ...and less of [this]()
+* ...and less of [this](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/app/models/file_document.rb)
+
+### Avoid callbacks when you can
+
+Callbacks in ActiveRecord are supposed to make our lives easier; they are not supposed to turn nice, sequential code into a giant pile of event-driven garbage the complicates the process of reading and writing to the database so much that it seems impossible to get anything to validate successfully.
+
+Choose your callbacks wisely, and only when really necessary.
+
+### Don't use `default_scope` unless you have a really, REALLY good reason to do so
+
+Putting a default scope on models tends to hork things up supremely. It's one of those nice to have features that's intended for the special case in which they actually do great things, but instead gets abused all to hell because we think we're saving ourselves a few keystrokes across a few views by adding a default scope to all our models. 
+
+The problem is that default scopes have a way of obscuring what models are being returned by conventional ActiveRecord calls, and changing the meaning of things unnecessarily.
+
+If you really think a default scope is good, try writing it as a named scope first. Explicit is better than "automagic" 99% of the time.
 
 ### Don't try to be too clever
 
