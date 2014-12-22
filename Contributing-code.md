@@ -19,9 +19,10 @@ This is a list of things that are either pet peeves, or just don't seem to make 
 
 ## Model style
 
-### Group associations, accessors, validations, scopes, and callbacks in consistent ways.
+### Group and order things consistently
 
-
+* Do more of [this](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/app/models/program.rb) (notice how associations, accessors, callbacks, validations, and scopes are all neatly put together - also notice how all validations associated with a given column are put together)
+* ...and less of [this]()
 
 ## Controller style
 
