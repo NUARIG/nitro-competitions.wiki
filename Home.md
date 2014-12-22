@@ -3,6 +3,8 @@ The wiki documents the *current* release version of **NITRO**Competitions only, 
 ## Contents
 1. [Getting help][1]
 1. [Installation][2]
+1. [Contributing code][3]
 
   [1]: https://github.com/NUBIC/nitro-competitions/wiki/Getting-help
   [2]: https://github.com/NUBIC/nitro-competitions/wiki/Installation
+  [2]: https://github.com/NUBIC/nitro-competitions/wiki/Contributing-code
