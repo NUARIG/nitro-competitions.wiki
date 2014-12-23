@@ -1,4 +1,4 @@
-This guide is <u>**not**</u> required reading for contributors. It is intended to help you increase the probability that your pull request is accepted.
+This guide is not required reading for contributors. It's just intended to help you increase the probability that your pull request is accepted.
 
 If your patch is good, well thought out, and fits in with the direction of the app, then there's a decent chance it'll be accepted. The basic github contribution workflow applies:
 
