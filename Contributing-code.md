@@ -8,8 +8,8 @@ If your patch is good, well thought out, and fits in with the direction of the a
 
 * Follow standards and conventions for the language (Ruby) and framework (Rails)
 * Leave the code better than you found it
-* Think about the future, and try to keep the code current where possible
-* Don't use the `Gemfile` as a way to avoid writing some code. Introducing "quick solution" gems to trivial problems will only cost maintenance time down the road.
+* Think about the future, and try to keep the code current (with language and framework recommendations) when possible
+* Don't use the `Gemfile` as a way to avoid writing some code. Introducing "quick solution" gems to trivial problems will only cost maintenance time down the road, so please consider adding gems with care.
 
 #### Easy stuff:
 
