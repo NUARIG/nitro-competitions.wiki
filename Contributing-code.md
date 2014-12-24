@@ -15,8 +15,10 @@ If your patch is good, well thought out, and fits in with the direction of the a
 
 If you're looking for something easy, but valuable, to do on the project here's a list of things I would **love** to get contributions on that are necessary, but not necessarily top priority, so they have a tendency to be ignored for a long time:
 
-* **Conversion to haml:** The project's views are a mix of haml and ERB. They will eventually all be haml.
+* **Conversion to haml:** The project's views are a mix of haml and ERB. They will eventually all be haml, so any view that you want to convert would be much appreciated.
 * **Test coverage:** I'm <u>**not**</u> a "100% coverage!" kind of person, but there's lots of gaps and inconsistencies in style. If you're looking to cleanup some model code, [this set of tests](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/spec/models/program_spec.rb) is the style we'd like to see going forward.
 * **Inconsistencies in naming:** We have a `Program` model, but commonly refer to it as a `Sponsor` in our communications and in the UI. This is just one example, but this model really ought to be renamed to `Sponsor`, and supporting controller/view code changed as well.
 * **Re-branding of app to NITRO**Competitions: Anywhere in the code that you see the "NUCATS Assist" name is an opportunity to change it. Some examples run deeper than others, and some are trivial to change while others could turn into a multi-day mini project.
-* **Wordiness in the UI**: There are many places in the UI where an abundance of words could be replaced with a more concise explanation, fewer words, or no words at all if an icon could replace it.
+* **Wordiness in the UI**: There are many places in the UI where an abundance of words could be replaced with a more concise explanation, or no words at all if an icon could replace it.
+
+Suggestions and pull requests in these **easy** areas are very much appreciated.
