@@ -1,1 +1,1 @@
-Starting with v2.5.0 (the next feature release) release notes will go here.
+Starting with v3.0.0 (the next release) release notes will go here.
