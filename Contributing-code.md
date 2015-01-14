@@ -8,8 +8,8 @@ If your patch is good, well thought out, and fits in with the direction of the a
 
 * Keep your pull requests small and focused whenever possible. It's better to create more, smaller pull requests that make manageable, incremental improvements, than to introduce fewer, larger pull requests that require more time to audit and review. It you're working on a large part of the code, try to break it down into smaller chunks of work that can be safely integrated into the app as it grows.
 * Follow standards and conventions for the language (Ruby) and framework (Rails)
-* Leave the code better than you found it
-* Think about the future, and try to keep the code current (with language and framework recommendations) when possible
+* Leave the code better than you found it.
+* Think about the future, and try to keep the code current (with language and framework recommendations) when possible.
 * Don't use the `Gemfile` as a way to avoid writing some code. Introducing "quick solution" gems to trivial problems will only cost maintenance time down the road, so please consider adding gems with care.
 
 #### Easy stuff:
