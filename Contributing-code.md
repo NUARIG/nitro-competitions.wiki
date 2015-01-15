@@ -14,7 +14,7 @@ If your patch is good, well thought out, and fits in with the direction of the a
 
 #### Easy stuff:
 
-If you're looking for something easy, but valuable, to do on the project here's a list of things I would **love** to get contributions on that are necessary, but not necessarily top priority, so they tend not to be the most urgent things. However, if a great pull request came along for them, we'd be likely to embrace it:
+If you're looking for something easy, but valuable, to do on the project here's a list of things we would **love** to get contributions on that are necessary, but not necessarily top priority, so they tend not to be the most urgent things. However, if a great pull request came along for them, we'd be likely to embrace it:
 
 * **Conversion to haml:** The project's views are a mix of haml and ERB. They will eventually all be haml, so any view that you want to convert would be much appreciated.
 * **Test coverage:** I'm <u>**not**</u> a "100% coverage!" kind of person, but there's lots of gaps and inconsistencies in style. If you're looking to cleanup some model code, [this set of tests](https://github.com/NUBIC/nitro-competitions/blob/671c98278ccf0f92ce8488dd043fbd4d06ddf199/spec/models/program_spec.rb) is the style we'd like to see going forward. The reason this style of testing is preferred right now is:
