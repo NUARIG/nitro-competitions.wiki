@@ -24,5 +24,6 @@ If you're looking for something easy, but valuable, to do on the project here's 
 * **Inconsistencies in naming:** We have a `Program` model, but commonly refer to it as a `Sponsor` in our communications and in the UI. This is just one example, but this model really ought to be renamed to `Sponsor`, and supporting controller/view code changed as well.
 * **Re-branding of app to NITRO**Competitions: Anywhere in the code that you see the "NUCATS Assist" name is an opportunity to change it. Some examples run deeper than others, and some are trivial to change while others could turn into a multi-day mini project.
 * **Wordiness in the UI**: There are many places in the UI where an abundance of words could be replaced with a more concise explanation, or no words at all if an icon could replace it.
+* **Partials that don't need to be partials**: Generally view partials in Rails are reusable components. In many places in the app, however, they seem to be used to break up the view code into multiple files. This creates needless jumping from one file to another when the entire could really be in a single file. So, unless there's a good argument to be made for breaking a view into reusable parts, a single view is generally preferred.
 
 Suggestions and pull requests in these **easy** areas are very much appreciated.
