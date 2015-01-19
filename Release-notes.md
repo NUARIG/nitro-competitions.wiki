@@ -1,6 +1,6 @@
 ## v3.0.0
 
-*by [jefflunt](https://github.com/jefflunt/)*
+2015-01-19 by [jefflunt](https://github.com/jefflunt/)
 
 This release marks the beginning of a lot of visual and consistency changes in the code.
 
