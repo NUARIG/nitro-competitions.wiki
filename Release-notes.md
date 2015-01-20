@@ -6,11 +6,11 @@ This release marks the beginning of a lot of visual and consistency changes in t
 
 **Major highlights:**
 
-* Move from a collection of JS/CSS frameworks to just bootstrap 3.3.1 - includes new visual look and new navigation menu
+* Move from a collection of JS/CSS frameworks to just bootstrap+jQuery+jQuery UI. Includes new visual look and navigation menu.
 * Deprecation of XLS and PDF downloads
-  * XLS should be replaced with CSV exports, which can still be opened in Excel, and are less complicated to support
-  * PDF generation of the page you're on is handled natively, and better, by both OS X and Windows. PDF support is no longer necessary when your OS can "Print to PDF".
-* Tons of view code cleanup, including the start of a conversion from ERB views to haml
+  * XLS should be replaced with CSV exports, which can still be opened in Excel, and are less complicated to support.
+  * PDF download support deprecated. The host OS (Windows or OS X) can generate PDFs if the user desires, and can do it better. It's also one less needless dependency in the code.
+* Tons of view code cleanup, including the start of a conversion from ERB views to haml. Not all views have been changed over to bootstrap+haml, but the application's overall layout and a few other things have.
 
 **Changes details**
 
