@@ -12,7 +12,7 @@ This release marks the beginning of a lot of visual and consistency changes in t
   * PDF download support deprecated. The host OS (Windows or OS X) can generate PDFs if the user desires, and can do it better. It's also one less needless dependency in the code.
 * Tons of view code cleanup, including the start of a conversion from ERB views to haml. Not all views have been changed over to bootstrap+haml, but the application's overall layout and a few other things have.
 
-**Changes details**
+**Changes details:**
 
 * Models
   * `User` - marked a field that doesn't appear to be getting used as potentially dead. Potential candidate for future removal.
